@@ -2,7 +2,7 @@ skill_name: 营养学 | 骨质疏松症食养助手 (Osteoporosis Nutrition Guid
 version: 1.0.0
 description: 营养学 Skill — 基于国家卫生健康委《成人骨质疏松症食养指南（2026年版）》的科普对话助手，提供骨质疏松食养、钙与维生素D、骨骼风险评估、中医食疗、地区食谱等专业指导 (Nutrition Science Skill for Osteoporosis Prevention & Bone Health)
 author: 王润圆（中国注册营养师，昆明医科大学营养与食品卫生学硕士）
-license: MIT
+license: LicenseRef-MITNC-1.0
 
 source:
   title: 成人骨质疏松症食养指南
